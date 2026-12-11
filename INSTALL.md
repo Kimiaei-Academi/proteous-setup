@@ -15,6 +15,13 @@
 - Marketplace: `kimiaei-academi`, plugin: `proteous@kimiaei-academi`
 - Config folder: `$CLAUDE_CONFIG_DIR` if set, else `~/.claude` (Windows: `%USERPROFILE%\.claude`).
 
+## Step 0: computer or phone?
+This page installs the **computer edition** only. Run `echo $CLAUDE_CODE_REMOTE` (PowerShell: `$env:CLAUDE_CODE_REMOTE`).
+- `true` means a Claude Code cloud session (the Claude app on a phone, or claude.ai/code): do nothing from this page. The phone edition is separate:
+  - If this session has a checkout of `Kimiaei-Academi/proteous` with `mobile/INSTALL.md`, read that file and follow it instead.
+  - Otherwise tell the student, in Persian: «این پیام نصب نسخه‌ی کامپیوتره. برای گوشی، راهنمای نسخه‌ی گوشی رو برو:» and give `https://github.com/Kimiaei-Academi/proteous-setup/blob/main/MOBILE.md`. Stop.
+- Anything else: a computer. Go on.
+
 ## Step 1: find the Claude command-line tool (CLI)
 Use the first that works and call it CLI below:
 1. `claude --version` on PATH.
