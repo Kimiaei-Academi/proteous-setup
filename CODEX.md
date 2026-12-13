@@ -16,7 +16,7 @@
 - Skills folder: `~/.agents/skills`; Codex instructions: `~/.codex/AGENTS.md` (or `$CODEX_HOME/AGENTS.md`)
 
 ## Step 1: already installed?
-If `~/.agents/skills/proteous/SKILL.md` exists and `~/.agents/proteous-codex` is a git checkout, run `git -C ~/.agents/proteous-codex pull --ff-only` and `node ~/.agents/proteous-codex/sync.mjs`, then go to step 6.
+If `~/.agents/skills/proteous/SKILL.md` exists and `~/.agents/proteous-codex` is a git checkout, update it instead of installing again: run `git -C ~/.agents/proteous-codex fetch --depth 1 origin main`, then `git -C ~/.agents/proteous-codex reset --hard FETCH_HEAD`, then `node ~/.agents/proteous-codex/sync.mjs` (a plain `pull` breaks on large releases), then go to step 6.
 
 ## Step 2: tools
 Check `git --version`, `gh --version` and `node --version` (Node 20 or newer). On Windows also try `C:\Program Files\Git\cmd\git.exe`, `C:\Program Files\GitHub CLI\gh.exe` and `C:\Program Files\nodejs\node.exe`, since PATH may not refresh in this session. Install only what is missing:
