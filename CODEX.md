@@ -51,8 +51,8 @@ The code expires after 15 minutes; if it does, open the window again. After «ت
   - None: show the signed-in name (`gh api user --jq .login`) and say: «هنوز دعوتی برای حساب `<name>` نیومده. این نام کاربری رو برای آکادمی بفرست. بعد از دعوت، پیام نصب آکادمی رو دوباره اینجا بفرست.» Stop.
 
 ## Step 4: download the kit
-Tell them first: «دانلود دستیار حدود ۷۵ مگابایته و ممکنه چند دقیقه طول بکشه.»
-Run with a command timeout of 10 minutes:
+Tell them first: «دانلود دستیار حدود ۴۰۰ مگابایته (یک بار؛ آپدیت‌های بعدی فقط فایل‌های عوض‌شده رو می‌گیرن) و بسته به اینترنت ممکنه ۱۰ تا ۳۰ دقیقه طول بکشه.»
+Run with a command timeout of 40 minutes:
 `git clone --depth 1 https://github.com/Kimiaei-Academi/proteous-codex.git ~/.agents/proteous-codex` (Windows: `"$HOME\.agents\proteous-codex"`).
 - Timed out or connection error: try once more; if it fails again, tell them to turn on or change their VPN and write «دوباره».
 - `Filename too long`: run `git config --global core.longpaths true`, delete the half-made folder, and try again.
