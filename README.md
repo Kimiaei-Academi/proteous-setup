@@ -3,9 +3,10 @@
 این صفحه فقط راهنمای نصب است. خود دستیار در مخزن خصوصی آکادمی است و فقط برای دانشجوهای دعوت‌شده نصب می‌شود.
 
 ## راهنمای PDF، قدم‌به‌قدم
-- **Claude روی کامپیوتر:** [دانلود PDF](pdf/PROTEOUS-Claude-Desktop-Guide.pdf)
-- **Codex (ChatGPT) روی کامپیوتر:** [دانلود PDF](pdf/PROTEOUS-Codex-Desktop-Guide.pdf)
-- **Codex (ChatGPT) روی گوشی:** [دانلود PDF](pdf/PROTEOUS-Codex-Mobile-Guide.pdf)
+PDF هر نسخه در ریپوی خصوصی همان نسخه است. فقط بعد از دعوت آکادمی و قبول کردن آن باز می‌شود:
+- **Claude روی کامپیوتر:** [باز کردن](https://github.com/Kimiaei-Academi/proteous)
+- **Codex (ChatGPT) روی کامپیوتر:** [باز کردن](https://github.com/Kimiaei-Academi/proteous-codex)
+- **Codex (ChatGPT) روی گوشی:** [باز کردن](https://github.com/Kimiaei-Academi/proteous-codex-mobile)
 
 ## قبل از شروع
 - اپ دسکتاپ **Claude** با تب **Code** (اشتراک Pro یا Max). دانلود: [claude.com/download](https://claude.com/download)
