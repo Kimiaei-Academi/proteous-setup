@@ -2,6 +2,11 @@
 
 این صفحه فقط راهنمای نصب است. خود دستیار در مخزن خصوصی آکادمی است و فقط برای دانشجوهای دعوت‌شده نصب می‌شود.
 
+## راهنمای PDF، قدم‌به‌قدم
+- **Claude روی کامپیوتر:** [دانلود PDF](pdf/PROTEOUS-Claude-Desktop-Guide.pdf)
+- **Codex (ChatGPT) روی کامپیوتر:** [دانلود PDF](pdf/PROTEOUS-Codex-Desktop-Guide.pdf)
+- **Codex (ChatGPT) روی گوشی:** [دانلود PDF](pdf/PROTEOUS-Codex-Mobile-Guide.pdf)
+
 ## قبل از شروع
 - اپ دسکتاپ **Claude** با تب **Code** (اشتراک Pro یا Max). دانلود: [claude.com/download](https://claude.com/download)
 - حساب **GitHub** که نام کاربری‌اش را به آکادمی داده‌ای و آکادمی دعوتت کرده است. لازم نیست ایمیل دعوت را باز کنی.
@@ -22,7 +27,9 @@
 اگر جایی گیر کردی، از صفحه‌ات عکس بگیر و برای آکادمی بفرست.
 
 ## نسخه‌ی گوشی
-فقط گوشی داری؟ نسخه‌ی گوشی جداست و راهنمای خودش را دارد: [MOBILE.md](MOBILE.md)
+فقط گوشی داری؟ نسخه‌ی گوشی جداست و راهنمای خودش را دارد:
+- **با Claude:** [MOBILE.md](MOBILE.md)
+- **با ChatGPT (Codex):** [MOBILE-CHATGPT.md](MOBILE-CHATGPT.md)
 
 ## نسخه‌ی Codex (ChatGPT)
 اگر به‌جای Claude از **Codex** (اپ ChatGPT، Codex CLI یا افزونه‌ی ویرایشگر) استفاده می‌کنی، همان قدم‌ها را برو، فقط در Codex این پیام را بفرست:
